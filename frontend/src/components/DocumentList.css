@@ -1,0 +1,148 @@
+/* src/components/DocumentList.css */
+
+.document-list-container {
+  margin-top: 50px;
+  padding-top: 30px;
+  border-top: 2px solid #eee;
+}
+
+.document-list-container h2 {
+  color: #333;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+}
+
+.document-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.document-card {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 20px;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.document-card:hover {
+  border-color: #667eea;
+  box-shadow: 0 5px 20px rgba(102, 126, 234, 0.2);
+  transform: translateY(-5px);
+}
+
+.document-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 15px;
+  gap: 10px;
+}
+
+.document-header h3 {
+  color: #333;
+  font-size: 1.1rem;
+  word-break: break-word;
+  flex: 1;
+  margin: 0;
+}
+
+.page-count {
+  background: #667eea;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.document-meta {
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.document-meta p {
+  margin: 5px 0;
+}
+
+.document-meta strong {
+  color: #555;
+}
+
+.document-keywords {
+  margin-top: 15px;
+}
+
+.document-keywords strong {
+  color: #555;
+  display: block;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+.keyword-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.keyword-tag {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 0.85rem;
+  color: #555;
+  transition: all 0.2s ease;
+}
+
+.keyword-tag:hover {
+  background: #f0f4ff;
+  border-color: #667eea;
+}
+
+.keyword-tag.more {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+  font-weight: 600;
+}
+
+.loading-text, .error-text {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+  font-size: 1rem;
+}
+
+.error-text {
+  color: #e74c3c;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .document-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .document-list-container h2 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .document-card {
+    padding: 15px;
+  }
+  
+  .document-header h3 {
+    font-size: 1rem;
+  }
+  
+  .keyword-tag {
+    font-size: 0.8rem;
+    padding: 4px 10px;
+  }
+}
